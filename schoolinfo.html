@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type=""],
+        input[type="number"],
+        input[type="email"] {
+            width: 95%;
+            padding: 10px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #007acc;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005a9c;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+        }
+        h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <h3>Spark School</h3>
+    <div class="container">
+        <h1>School Info</h1>
+        <form action="schoolinfo.php" method="post">
+            <label for="Schoolname">School Name</label>
+            <input type="text"  placeholder="School Name" name="name" required>
+
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Address" name="address" required>
+
+            <label for="Phone">Phone number</label>
+            <input type="text" id="Phone" placeholder="Phone number" name="phone" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Email" name="email" required>
+
+            <label for="Principal's name">Principal's name</label>
+            <input type="text" id="Principal's name" placeholder="Principal's name" name="principal" required>
+
+            <label for="Number of students">Number of students</label>
+            <input type="number" id="Number of students" placeholder="Number of students" name="students" required>
+            
+            <label for="Number of Teachers">Number of Teachers</label>
+            <input type="number" id="Number of Teachers" placeholder="Number of Teachers" name="Teachers" required>
+
+            <label for="Courses offered">Courses offered</label>
+            <input type="text" id="Courses offered" placeholder="Courses offered" name="Courses" required>
+            
+            <label for="Facilities available">Facilities available</label>
+            <input type="text" id="Facilities available" placeholder="Facilities available" name="faciliti" required>
+            
+            <label for="Website URL">Website URL</label>
+            <input type="text" id="Website URL" placeholder="Website URL" name="website" required>
+            
+            <input type="submit" value="submit" name="save">
+        </form>
+    </div>
+</body>
+</html>

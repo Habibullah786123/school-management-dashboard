@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type=""],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"],
+        input[type="Department ID"] {
+            width: 95%;
+            padding: 10px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #007acc;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005a9c;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+        }
+        h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <h3>Spark School</h3>
+    <div class="container">
+        <h1>School Info</h1>
+        <form action="subject.php" method="post">
+            <label for="Subject_name">Subject Name</label>
+            <input type="text"  placeholder="Subject Name" name="name" required>
+
+            <label for="Subject Code">Subject Code</label>
+            <input type="text" id="Subject Code" placeholder="Subject Code" name="code" required>
+
+            <label for="Discription">Discription</label>
+            <textarea name="discription" tabindex="text" id="discription" cols="60" rows="5"></textarea>
+
+            <label for="Department_ID">Department ID</label>
+            <input type="text" id="Department ID" placeholder="Department ID" name="departmentid" required>
+
+            
+            <label for="Teacher_id">Teacher ID</label>
+            <input type="text" id="Teacher ID" placeholder="Teacher ID" name="teacherid" required>
+
+            <label for="Starts From">Starts From</label>
+            <input type="time" id="Starts From" placeholder="Starts From" name="from" required>
+
+            <label for="End to">End to</label>
+            <input type="time" id="End to" placeholder="End to" name="to" required>
+
+            <label for="Start Date">Start Date</label>
+            <input type="date" id="Start Date" placeholder="Start Date" name="start" required>
+            
+            <label for="End Date">End Date</label>
+            <input type="date" id="End Date" placeholder="End Date" name="end" required>
+
+            <input type="submit" value="save" name="save">
+        </form>
+    </div>
+</body>
+</html>

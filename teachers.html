@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type=""],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"],
+        input[type="Gander"] {
+            width: 95%;
+            padding: 10px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #007acc;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005a9c;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+        }
+        h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <h3>Spark School</h3>
+    <div class="container">
+        <h1>School Info</h1>
+        <form action="teachres.php" method="post">
+            <label for="first_name">First Name</label>
+            <input type="text" id="First Name" placeholder="First Name" name="name" required>
+
+            <label for="Last Name">Last Name</label>
+            <input type="text" id="Last Name" placeholder="Last Name" name="lastname" required>
+
+            <label for="Gander">Gander</label>
+            <input type="text" id="Gander" placeholder="Gander" name="gander" required>
+
+            <label for="Dateofbirth">Date Of Birth</label>
+            <input type="date" id="Date Of Birth" placeholder="Date Of Birth" name="birth" required>
+
+            <label for="Email">Email</label>
+            <input type="email" id="Email" placeholder="Email" name="email" required>
+
+            <label for="Phone Number">Phone Number</label>
+            <input type="number" id="Phone Number" placeholder="Phone Number" name="phone" required>
+            
+            <label for="Address">Address</label>
+            <input type="text" id="Address" placeholder="Address" name="address" required>
+
+            <label for="JoiningDate">Joining Date</label>
+            <input type="date" id="Joining Date" placeholder="Joining Date" name="joining" required>
+
+            <label for="Department">Department</label>
+            <input type="text" id="Department" placeholder="Department" name="department" required>
+
+            <label for="Qualification">Qualification</label>
+            <input type="text" id="Qualification" placeholder="Qualification" name="qualification" required>
+
+            <input type="submit" value="submit" name="save">
+        </form>
+    </div>
+</body>
+</html>

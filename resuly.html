@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta dat="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type=""],
+        input[type="number"],
+        input[type="time"],
+        input[type="Student Name"],
+        input[type="Gander"] {
+            width: 95%;
+            padding: 10px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        textarea{
+            width: 95%;
+            padding: 10px;
+            font-size: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;   
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #007acc;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005a9c;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+        }
+        h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <h3>Spark School</h3>
+    <div class="container">
+        <h1>School Info</h1>
+        <form action="result.php" method="post">
+            <label for="Student Name">Student Name</label>
+            <input type="text" id="Student Name" placeholder="Student Name"  name="name" required>
+            
+            <label for="Math Marks"></label>
+            <input type="number" id="Math Marks" placeholder="Math Marks"  name="math" required>
+            
+            <label for="Science Marks">Science Marks</label>
+            <input type="number" id="Science Marks" placeholder="Science Marks"  name="science" required>
+
+            <label for="English marks">English marks</label>
+            <input type="number" id="English marks" placeholder="English marks"  name="english" required>
+            
+            <label for="Chemistry Marks">Chemistry Marks</label>
+            <input type="number" id="Chemistry Marks" placeholder="Chemistry Marks"  name="chemistry" required>
+           
+            <label for="Physics Marks">Physics Marks</label>
+            <input type="number" id="Physics Marks" placeholder="Physics Marks"  name="physics" required>
+
+            
+            
+            <input type="submit" value="save" name="save">
+        </form>
+    </div>
+</body>
+</html>
